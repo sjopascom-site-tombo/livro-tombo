@@ -1,0 +1,29 @@
+{
+  "name": "Paróquia São José Operário",
+  "short_name": "São José Operário",
+  "description": "Ilha do Governador · Rio de Janeiro · Missionários da Sagrada Família",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#8b1e1e",
+  "icons": [
+    {
+      "src": "app/icone-192-3457f1da.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "app/icone-512-3457f1da.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "app/icone-mascara-512-3457f1da.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
