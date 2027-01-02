@@ -8,25 +8,6 @@ X-WR-TIMEZONE:America/Sao_Paulo
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:sece-mxx8ifb7429z7@clara-press
-DTSTAMP:20261231T000000Z
-SUMMARY:Celebrações de Ano novo
-DTSTART:20261231T190000
-DTEND:20261231T193000
-RRULE:FREQ=DAILY;COUNT=2
-LOCATION:Matriz\, Nossa Senhora de Lourdes e Nossa Senhora da Conceição
-DESCRIPTION:31 de dezembro e 1 de janeiro · 19h às 19h30. Celebrações de Ano novo
-END:VEVENT
-BEGIN:VEVENT
-UID:sece-my7vnwn72jhz9@clara-press
-DTSTAMP:20270101T000000Z
-SUMMARY:Santa Missa pelos Sonhos
-DTSTART:20270101T190000
-DTEND:20270101T210000
-LOCATION:Matriz São José Operário\, Rua Gregório de Castro Morais\, 1058  - Jardim Guanabara - Ilha do Governador - Rio de Janeiro - RJ - CEP: 21931-350
-DESCRIPTION:Todo dia 1º de cada mês as 19:00 na Matriz
-END:VEVENT
-BEGIN:VEVENT
 UID:p-95061e64dc51@clara-press
 DTSTAMP:20270411T000000Z
 SUMMARY:Feijoada do ECC
